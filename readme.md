@@ -16,3 +16,8 @@ Everything is self-custody. Only the user controls their keys.
 - Run pnpm contracts:compile to compile contracts
 - Run pnpm backend:dev to start the backend
 - Run pnpm mobile:start to launch Expo
+
+
+# ss
+![alt text](<Screenshot 2025-10-31 at 2.48.43 PM.png>)
+![alt text](<Screenshot 2025-10-31 at 2.48.19 PM.png>)
